@@ -1,0 +1,16 @@
+labex:project/ $ pwd
+/home/labex/project
+labex:project/ $ mkdir joury
+mkdir: cannot create directory 'joury': File exists
+labex:project/ $ ls
+joury  joury.py
+labex:project/ $ cd joury
+labex:joury/ $ nano joury.py
+labex:joury/ $ python3 joury.py
+
+Student Name: Salma
+Student ID: 12345
+Grades: [85, 92, 78]
+Average: 85.0
+Final Grade: B
+labex:joury/ $
